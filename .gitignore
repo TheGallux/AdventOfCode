@@ -3,8 +3,13 @@ __pycache__
 
 dayN.txt
 
+# old system (to delete eventually)
 */data/*.txt
 !*/data/exemples/*.txt
+
+# new system
+*/data/day*/input.txt
+!*/data/day*/exemple*.txt
 
 # Runner files
 *.o

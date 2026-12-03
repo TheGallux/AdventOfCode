@@ -238,8 +238,6 @@ int main(int argc, char *argv[])
     if (opt == NULL)
         return 1;
 
-    printf("%d, %d, %s\n", opt->year, opt->day, opt->exemple ? "true" : "false");
-
     if (!options_validate(opt))
     {
         free(opt);
