@@ -3,7 +3,7 @@ Advent of Code 2026 - Day 1
 https://adventofcode.com/2026/day/1
 """
 
-from sys import argv
+import sys
 
 from functools import reduce
 
@@ -21,7 +21,7 @@ def parser(fp: str) -> list[int]:
     return lines
 
 
-def solver(fp: str, reversed: bool) -> list[int]:
+def solver(fp: str, reverse: bool) -> list[int]:
     """
     Common solver for part 1 & 2
     Returns the solted list of IDs
@@ -40,7 +40,7 @@ def solver(fp: str, reversed: bool) -> list[int]:
     sorted_occurrence = sorted(
         list(occurrence.items()),
         key=lambda x: x[1],
-        reverse=reversed
+        reverse=reverse
     )
 
     numbers = reduce(
@@ -69,10 +69,10 @@ def part2(fp):
 
 
 if __name__ == "__main__":
-    if len(argv) != 2:
-        exit(1)
+    if len(sys.argv) != 2:
+        sys.exit(1)
 
-    filepath = argv[1]
+    filepath = sys.argv[1]
 
     part1_result: int = part1(filepath)
     print(f"Part 1 Result: {part1_result}")
