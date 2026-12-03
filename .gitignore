@@ -5,3 +5,7 @@ dayN.txt
 
 tests/*.txt
 !tests/exemples/*.txt
+
+# Runner files
+*.o
+aoc
