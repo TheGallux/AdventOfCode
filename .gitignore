@@ -3,8 +3,8 @@ __pycache__
 
 dayN.txt
 
-tests/*.txt
-!tests/exemples/*.txt
+*/data/*.txt
+!*/data/exemples/*.txt
 
 # Runner files
 *.o
