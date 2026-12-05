@@ -1,6 +1,6 @@
 """
-Advent of Code 20XX - Day N
-https://adventofcode.com/20XX/day/N
+Advent of Code 2015 - Day 10
+https://adventofcode.com/2015/day/10
 """
 
 import sys
@@ -56,6 +56,7 @@ def part1(fp: str) -> int:
     """
 
     return solver(fp, 40)
+
 
 def part2(fp: str) -> int:
     """
