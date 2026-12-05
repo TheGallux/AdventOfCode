@@ -82,9 +82,9 @@ bool options_validate(const struct options *opt)
         return false;
     }
 
-    if (opt->day < 1 || opt->day > 24)
+    if (opt->day < 1 || opt->day > 25)
     {
-        fprintf(stderr, "Invalid day: %d (expected 1-24)\n", opt->day);
+        fprintf(stderr, "Invalid day: %d (expected 1-25)\n", opt->day);
         return false;
     }
 
