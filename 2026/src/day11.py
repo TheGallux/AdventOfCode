@@ -15,7 +15,7 @@ def parser(fp: str) -> list[str]:
     def parse_int(string: str | None) -> int | str | None:
         try:
             return int(string)
-        except ValueError:
+        except (TypeError, ValueError):
             return string
 
     with open(fp, 'r', encoding="utf-8") as f:
